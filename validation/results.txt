@@ -1,0 +1,23 @@
+H_LIQUID 41 W/m2K, warm setting 17.8 C
+{'rate': 0.00154, 'exponent': 0.166, 'feedback': 5.49, 'escape_mm': 1.11, 'permeability': 9.88e-22} condition number 17
+RMSE 0.83 points, R2 0.993
+0.8 measured [ 4.4 11.1 20.9 35.6] model [ 5.5 12.6 22.  34.4]
+2.7 measured [ 1.1  2.5  4.5  7.2 10.9 15.8 22.6 31.9] model [ 1.2  2.7  4.6  7.  10.3 14.7 21.4 33.1]
+4.5 measured [ 0.7  1.5  2.7  4.1  5.9  8.3 11.3 15.2 20.1 26.5 34.6] model [ 0.7  1.5  2.5  3.7  5.3  7.3  9.9 13.7 20.  27.8 34. ]
+6.6 measured [0.2 0.4 0.7 1.  1.4 1.8 2.2 2.8 3.4 4.1 4.9 5.9] model [0.1 0.2 0.4 0.6 0.8 1.1 1.5 2.1 2.9 4.4 6.2 6.9]
+permeability ~ capillary porosity^1: 6 of 11 reproducible, centre 0.92, sd of ln factor 0.50; left-out error: mean 26.9, median 17.0 points (guessing the median loss: 21.7, 18.0)
+permeability ~ capillary porosity^2: 7 of 11 reproducible, centre 0.80, sd of ln factor 0.51; left-out error: mean 22.1, median 13.5 points (guessing the median loss: 21.7, 18.0)
+permeability ~ capillary porosity^3: 7 of 11 reproducible, centre 0.78, sd of ln factor 0.58; left-out error: mean 22.9, median 15.3 points (guessing the median loss: 21.7, 18.0)
+study          w/c  cycles  measured  left-out prediction  rate factor
+Gao          0.450     100      77.7                  0.8          nan
+Arowojolu    0.420     300      18.0                  1.4          nan
+Krstic       0.410    1000      10.3                 15.2         0.39
+Yuan         0.325     300      14.1                  0.6          nan
+Kang         0.430     210      45.0                 50.7         0.76
+Song         0.380      90      42.2                  8.1         2.22
+Qudoos       0.500     300      14.2                  9.5         0.91
+Cho          0.450     300      16.1                  3.8          nan
+Liu          0.470     200      39.8                 70.1         0.63
+Wei          0.310     150       9.6                  9.8         0.78
+Zhang        0.400     300      37.2                 80.9         0.55
+{'rate': 0.001537, 'exponent': 0.1664, 'feedback': 5.485, 'escape_mm': 1.106, 'permeability': 9.881e-22, 'scale_mm': 0.868, 'strength_power': 1.1, 'k_power': 2.0, 'lab': 0.797, 'lab_sd': 0.509}

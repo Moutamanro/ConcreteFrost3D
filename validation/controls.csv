@@ -1,0 +1,12 @@
+author,year,doi,material,wc,entrained,air,cycles,rdem_loss,read
+Gao,2023,10.3390/ma16165525,concrete,0.45,yes,,100,77.68,text
+Arowojolu,2025,10.3390/ma18061266,concrete,0.42,yes,6.5,300,18,table
+Krstic,2021,10.3390/ma14010154,concrete,0.41,yes,5.9,1000,10.3,table
+Yuan,2021,10.3390/ma14051304,concrete,0.325,yes,,300,14.1,figure
+Kang,2022,10.3390/ma15072495,shotcrete,0.43,no,,210,45,figure
+Song,2025,10.3390/ma18081866,recycled aggregate concrete,0.38,no,,90,42.2,text
+Qudoos,2020,10.3390/ma13010251,concrete,0.50,yes,,300,14.24,text
+Cho,2021,10.1186/s40069-020-00447-4,concrete,0.45,yes,6,300,16.1,text
+Liu,2026,10.1038/s41598-026-68097-2,concrete,0.47,no,,200,39.8,text
+Wei,2024,10.1186/s40069-023-00656-7,recycled aggregate concrete,0.31,no,,150,9.556,table
+Zhang,2021,10.3390/cryst11060665,concrete,0.40,no,,300,37.2,text

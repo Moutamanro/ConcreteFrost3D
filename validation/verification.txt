@@ -1,0 +1,23 @@
+Largest error at the centre of a 100 mm cube cooling from 20 to -22 C, without ice
+  10.0 mm cells  0.152 C
+   5.0 mm cells  0.023 C
+   2.5 mm cells  0.006 C
+Modulus (%) of a homogeneous 100 mm cube after 300 cycles. The pressure is averaged over 5 mm, whatever the cell size
+  w/c  procedure  cells            2 % air   3 %   4 %   5 %   6 %   7 %
+  0.45     A      5.0 mm                 5.1  49.0  67.7  81.4  93.4  97.2
+  0.45     A      2.5 mm                 5.1  50.5  69.3  83.8  95.6  97.7
+  0.45     A      2.5 mm, no averaging   5.1  48.5  59.8  74.5  83.0  88.5
+  0.45     B      5.0 mm                 8.3  94.4  99.0  99.9 100.0 100.0
+  0.45     B      2.5 mm                 8.4  95.0  99.2  99.9 100.0 100.0
+  0.45     B      2.5 mm, no averaging   8.2  93.3  98.6  99.8 100.0 100.0
+  0.60     A      5.0 mm                 5.0  28.6  39.3  43.4  78.3  90.8
+  0.60     A      2.5 mm                 5.0  28.6  39.3  43.3  78.3  90.9
+  0.60     A      2.5 mm, no averaging   5.0  27.5  39.4  55.9  60.8  63.4
+  0.60     B      5.0 mm                 5.0  75.4  90.6  97.9  99.7  99.9
+  0.60     B      2.5 mm                 5.0  75.7  90.6  98.4  99.7  99.9
+  0.60     B      2.5 mm, no averaging   5.0  70.3  87.8  95.6  98.3  99.7
+Modulus (%) after 300 cycles: homogeneous cube, mean of 8 cubes with 15 % local variation of strength
+  2.7 % air   35.6   34.6
+  4.5 % air   65.7   64.3
+  5.5 % air   83.3   80.1
+  6.6 % air   94.4   90.9

@@ -1,0 +1,12 @@
+{
+ "rate": 0.001537,
+ "exponent": 0.1664,
+ "feedback": 5.485,
+ "escape_mm": 1.106,
+ "permeability": 9.881e-22,
+ "scale_mm": 0.868,
+ "strength_power": 1.1,
+ "k_power": 2.0,
+ "lab": 0.797,
+ "lab_sd": 0.509
+}

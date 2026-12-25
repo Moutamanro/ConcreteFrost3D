@@ -1,0 +1,67 @@
+{
+ "mixes": [
+  {
+   "name": "Plain, 2 % air",
+   "wc": 0.45,
+   "cement": 400.0,
+   "air": 2.0,
+   "entrained": false,
+   "surface": 12.0,
+   "fc": 45.0
+  },
+  {
+   "name": "3 % air",
+   "wc": 0.45,
+   "cement": 400.0,
+   "air": 3.0,
+   "entrained": true,
+   "surface": 25.0,
+   "fc": 45.0
+  },
+  {
+   "name": "4.5 % air",
+   "wc": 0.45,
+   "cement": 400.0,
+   "air": 4.5,
+   "entrained": true,
+   "surface": 25.0,
+   "fc": 45.0
+  },
+  {
+   "name": "6 % air",
+   "wc": 0.45,
+   "cement": 400.0,
+   "air": 6.0,
+   "entrained": true,
+   "surface": 25.0,
+   "fc": 45.0
+  }
+ ],
+ "slots": [
+  0,
+  1,
+  2,
+  3,
+  0,
+  1,
+  2,
+  3,
+  0,
+  1,
+  2,
+  3
+ ],
+ "chamber": {
+  "procedure": "B",
+  "size": 100.0,
+  "cycles": 300,
+  "cold": -22.0,
+  "warm": 15.0,
+  "core_low": -18.0,
+  "core_high": 4.0,
+  "h_air": 25.0,
+  "rate": 1.0,
+  "scatter": 5.0,
+  "seed": 1
+ }
+}
